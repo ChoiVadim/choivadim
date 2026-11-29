@@ -5,8 +5,6 @@
 
 # Hello There 👋
 
----
-
 ## ⚡ About Me
 - 💻 Passionate about **AI**, **SaaS products**, and **automation tools**
 - 💬 `ping` me about **Agents**, **Harness**, **Raspberry Pi / ESP32** 

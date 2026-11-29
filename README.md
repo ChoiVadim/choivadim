@@ -5,9 +5,6 @@
 
 # Hello There 👋
 
-**Agentic Engineer**
-
-
 ---
 
 ## ⚡ About Me
